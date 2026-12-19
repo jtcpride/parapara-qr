@@ -79,3 +79,13 @@ Reuse terms will be defined separately.
 ```text
 このリポジトリは試作品の公開であり、現時点ではライセンス条件をまだ確定していない。
 ```
+
+## 同梱の第三者コード（自作部分とは別）
+
+標準QRの生成・認識に既存ライブラリを使っています。以下の全文を配布物に同梱し、単一HTMLにも含めています。この追記は、自作コードに対するライセンスの変更・付与を意味しません。
+
+- [jsQR 1.4.0 / Apache-2.0](jsQR-Apache-2.0.txt) — decoderの埋込は上流配布ソースと一致。自作側がバイナリ出力を利用します。
+- [QRCode.js / MIT](qrcodejs-MIT.txt) — エンコーダーの埋込は比較した上流minifiedソースと一致。別の自作コードで実行時に `makeImage` を上書きしています。
+- [qrcode-generator / MIT](qrcode-generator-MIT.txt) — エンコーダーの埋込は当プロジェクト向けの版です。厳密な元バージョンは未照合です。
+
+QRコードは株式会社デンソーウェーブの登録商標です。
